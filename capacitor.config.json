@@ -1,0 +1,8 @@
+{
+  "appId": "com.mhrnki.senirupaguru",
+  "appName": "Seni Rupa Guru SMP",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
